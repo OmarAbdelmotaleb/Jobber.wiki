@@ -1,9 +1,11 @@
 ## Project Overview
 
 Imagine a job search where juggling multiple applications and deadlines doesn't feel like a overwhelming and chaotic act. Introducing Jobber, the Job Application Tracker, your one-stop software solution for organization and efficiency. Designed for job seekers across industries and experience levels, it tackles the common pain points of managing applications, boosting your chances of landing that dream role.
+
 **The Problem:** Disorganized applications, forgotten deadlines, and scattered information can leave you feeling overwhelmed and frustrated. Struggling to track progress and tailor applications for each opportunity hinders your chances of success and therby leading to missing job opportunities.
 
 **The Solution:** Jobber centralizes everything. Create detailed profiles for each application, storing resumes, cover letters, notes, and interview information. Visualize your progress with customizable filters, receive timely reminders, and never miss a job opportunity. Manage company and contact details effortlessly, and leverage the resume parser to tailor your applications with missing keywords from the job description.
+
 **What does success look like for us?:** We measure success by your transformed job search experience. Imagine feeling organized, confident, and in control. Picture yourself landing more interviews, securing offers, and ultimately, landing that dream job. With Jobber, your job search becomes a strategic journey, not a chaotic scramble. Let's get you there!
 
 ## Roles
