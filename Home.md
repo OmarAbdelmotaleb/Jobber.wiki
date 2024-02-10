@@ -13,7 +13,7 @@ Imagine a job search where juggling multiple applications and deadlines doesn't 
 - Project Lead: Raj Palival
 - Back-End Developer: Omar Abdelmotaleb, Dev Patel
 - Front-End Developer: Raj Palival
-- Dev-Ops Engineer: Arjun Khatri
+- Dev-Ops Engineer: Arjun Khatri, Amith Vishnu
 
 ## Communications Plan
 - Our only means of communication is Discord.
