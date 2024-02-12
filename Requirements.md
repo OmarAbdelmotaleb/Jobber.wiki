@@ -17,7 +17,8 @@ The application shall allow users to manually add the job they want to track usi
 The application shall allow users to sign up and sign in and have a basic user profile.
 ### R05
 The application shall support text parsing on resume and job description, displaying the extracted keywords from the parsed result to the user.
-### R06
+### R06 
+The application shall allow the user to sort their applications if they want to just see certain applications of a certain type in the table
 ### R07
 ### R08
  The application shall provide personalized job recommendations to the user based on their profile and past applications
