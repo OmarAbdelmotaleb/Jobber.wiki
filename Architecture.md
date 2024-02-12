@@ -36,4 +36,53 @@ The Job applications tracking system enables user to organize their applications
 ## Container view
 ![Level 2-Container View](https://github.com/OmarAbdelmotaleb/Jobber/blob/main/wiki-images/Container%20Diagram.jpg)
 # Non-functional requirements
+
+Performance Requirements:
+
+The system should be able to handle a specific number of concurrent users without performance issues.
+Response time for fetching data and displaying on the dashboard should be valid.
+
+Scalability:
+
+The system should be scalable to accommodate increasing numbers of users and data over time.
+It should support scaling of resources (both horizontally and vertically) without significant downtime.
+
+Reliability and Availability:
+
+The system should have an uptime of at least 99.9%.
+It should have mechanisms for data backup and recovery in case of system failure.
+
+Security:
+
+Secure handling of sensitive data such as personal details, resumes, and cover letters.
+Implement secure authentication and authorization mechanisms.
+Regular security audits and compliance with data protection regulations (like GDPR).
+
+Usability:
+
+The user interface should be intuitive and user-friendly.
+Support for multiple browsers and devices.
+Minimal training requirement for users.
+
+
+Maintainability:
+
+The system should be easy to maintain and update.
+Use of modular architecture to facilitate updates and maintenance.
+Comprehensive documentation for future maintenance and upgrades.
+
+Data Integrity:
+
+Ensure accuracy and consistency of data throughout its lifecycle.
+Implement input validation to prevent data corruption.
+
+Compatibility:
+
+Compatibility with various file formats for resumes and cover letters.
+Ensure integration capabilities with external APIs or services if required.
+
+Legal and Compliance:
+
+Compliance with employment and privacy laws in the regions of operation.
+Regular updates to the system in response to changes in legal requirements
 # Assumptions
