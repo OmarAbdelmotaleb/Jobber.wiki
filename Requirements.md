@@ -6,7 +6,9 @@ Below are some requirements for the Jobber application. The requirements shall b
 
 
 ### R00
+The application shall remind the user of upcoming deadlines for relevant jobs.
 ### R01
+The application shall categorize jobs on their stages in the application progress. 
 ### R02
 ### R03
 ### R04
