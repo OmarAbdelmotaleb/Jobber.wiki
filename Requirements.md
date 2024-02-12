@@ -20,3 +20,4 @@ The application shall support text parsing on resume and job description, displa
 ### R06
 ### R07
 ### R08
+ The application shall provide personalized job recommendations to the user based on their profile and past applications
