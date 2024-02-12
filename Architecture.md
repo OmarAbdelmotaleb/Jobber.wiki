@@ -85,4 +85,28 @@ Legal and Compliance:
 
 Compliance with employment and privacy laws in the regions of operation.
 Regular updates to the system in response to changes in legal requirements
+
 # Assumptions
+
+User Behavior:
+
+Users will enter accurate and complete information in the application forms.
+Users have an understanding of job application processes.
+
+Technical Environment:
+
+Users have access to devices with internet connectivity.
+Browsers used by users are updated to support modern web tech
+
+Data Sources:
+
+Job descriptions and requirements are standardized to some extent for effective parsing.
+
+Third-Party Services:
+
+Dependence on third-party services for features like email notifications, if any, are reliable and have SLAs in place.
+
+Market and User Base:
+
+The system is designed for a specific target market (e.g., professionals, students) and assumptions about user needs and behaviors are based on this market.
+
