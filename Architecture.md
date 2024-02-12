@@ -1,5 +1,11 @@
 # Overview
 The Job applications tracking system enables user to organize their applications in much more efficient way and providing them a central hub for all of their application details, resume and cover letter attachments. This application will input job details from the user through forms and store them in the database. The backend application will then provide resume and job description parsing functionality. whose output will be displayed to the user through the front end alongside dashboard with few job application status metrics.
+* Application type -> Web-Application, Single Page Application (SPA)
+* Hosting:
+    * Front-End -> Local Dev Server
+    * Back-End -> Local Dev Server
+    * Database -> AWS RDS free tier service
+* User Types -> Any individual who is seeking a Job, single user role.
 
 # Technology Stack
 ## Languages
