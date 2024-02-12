@@ -10,9 +10,13 @@ The application shall remind the user of upcoming deadlines for relevant jobs.
 ### R01
 The application shall categorize jobs on their stages in the application progress. 
 ### R02
+The application shall display all the tracked jobs by the user in a table in one single view
 ### R03
+The application shall allow users to manually add the job they want to track using a form input.
 ### R04
+The application shall allow users to sign up and sign in and have a basic user profile.
 ### R05
+The application shall support text parsing on resume and job description, displaying the extracted keywords from the parsed result to the user.
 ### R06
 ### R07
 ### R08
