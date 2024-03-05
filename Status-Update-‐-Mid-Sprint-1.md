@@ -1,6 +1,6 @@
 # Project Jobber Status Update
 ## MID of Sprint 1
-## Date:  2024-02-19 - 2024-02-19
+## Date:  2024-02-19 - 2024-02-26
 ## Major Project Feature Summary:
 
 | Status | Symbol | 
