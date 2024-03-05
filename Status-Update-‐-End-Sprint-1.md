@@ -14,17 +14,17 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Account creation and login page   | ⛔️ | 0%   |
-| User Authentication               | ⛔️ | 0%   |
-| Status Dashboard Homepage         | ⛔️ | 0%   |
-| Resume Parsing                    | ⛔️ | 0%   |
-| Company Management System         | ⛔️ | 0%   |
-| Contact Management System         | ⛔️ | 0%   |
-| Reminder System                   | ⛔️ | 0%   |
-| Filtering Options                 | ⛔️ | 0%   |
-| Website Navigation                | 🔶 | 50%  |
-| Analytics Dashboard               | ⛔️ | 0%   |
-| Job Tracking Page (Main app)      | 🔶 | 40%  |
+| Account creation and login page   | ⛔️ | 0%    |
+| User Authentication               | ⛔️ | 0%    |
+| Status Dashboard Homepage         | ⛔️ | 0%    |
+| Resume Parsing                    | ⛔️ | 0%    |
+| Company Management System         | ⛔️ | 0%    |
+| Contact Management System         | ⛔️ | 0%    |
+| Reminder System                   | ⛔️ | 0%    |
+| Filtering Options                 | 🔶 | 20%   |
+| Website Navigation                | 🔶 | 50%   |
+| Analytics Dashboard               | ⛔️ | 0%    |
+| Job Tracking Page (Main app)      | 🔶 | 40%   |
 
 
 ## Current Project Status Summary: ⛔️
@@ -33,12 +33,12 @@ With the end of Sprint 1, the project has completed the initial setups and boots
 
 ## Team Status Summary:
 
-The team is currently focused on testing the pipeline between each ends' connections to prepare for full feature development.
+The team is currently focused on testing the pipeline between each ends' connections to prepare for full feature development and being able to accomplish CRUD operations on the job applications. Also briefly look into 3rd party api's for resume parsing.
 
 ## Team Goals for the upcoming week: 
 - Complete the front end for the Job Tracking Page.
 - Complete all bootstrapping requirements.
-- Complete database schema.
+- Complete database schema with necessary tables, entities and attributes with suitable datatypes.
 
 ## Individual Team Member Status:
 
@@ -66,7 +66,7 @@ The team is currently focused on testing the pipeline between each ends' connect
 
 * Status meeting (ALL) 02/27/2024
 * Development meeting (ALL) 02/29/2024
-* Database discussion (Dev & Raj) 02/29/2024
+* Backend commit issues discussion (Dev & Raj) 02/29/2024
 
 ## Team Project Decisions:
 
