@@ -53,13 +53,13 @@ The team is currently focused to complete the Job Tracking Page's full functiona
 
   **Next week:** 
 
-* **Arjun:** Worked on resolving errors with Elastic Beanstalk to RDS connection.
+* **Arjun:** Hosting front end using AWS S3 bucket.
 
-  **Next week:** Setup CI/CD pipeline for the front end.
+  **Next week:** Creating CI/CD pipeline for the front end.
 
-* **Amith:** Worked on crew CI pipeline for backend and creating database with relational mapping. Added sample data.
+* **Amith:** Worked on creating tables and their relational mapping and worked on creating CI/CD pipeline.
 
-  **Next week:** Complete database tables for company and contact. Test production data storage.
+  **Next week:** Working on tables related to company and jobs of the ag-grid. Also development in the backup of api calls.
 
 ## Past week team activities:
 
