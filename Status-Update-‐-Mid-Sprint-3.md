@@ -21,7 +21,7 @@
 | Company Management System         | ⛔️ | 0%   |
 | Contact Management System         | ⛔️ | 0%   |
 | Reminder System                   | ⛔️ | 0%   |
-| Filtering Options                 | 🔶 | 100%  |
+| Filtering Options                 | ✅ | 100%  |
 | Website Navigation                | 🔶 | 60%  |
 | Analytics Dashboard               | ⛔️ | 0%   |
 | Job Tracking Page (Main app)      | 🔶 | 60%  |
