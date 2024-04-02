@@ -49,9 +49,9 @@ The team is currently focused to complete the Job Tracking Page's full functiona
 
 * **Next week:** Complete all backend authentication to link up with the frontend.
 
-* **Dev:** 
+* **Dev:** Working on apis to work with user job applications
 
-  **Next week:** 
+  **Next week:** Continue Working on apis to work with user job applications
 
 * **Arjun:** Hosting front end using AWS S3 bucket.
 
