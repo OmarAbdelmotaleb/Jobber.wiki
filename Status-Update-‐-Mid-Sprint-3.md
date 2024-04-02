@@ -14,17 +14,17 @@
 
 | Feature | Status | Completion Percentage |
 |:--|:--|:-- |
-| Account creation and login page   | 🔶 | 75%  |
-| User Authentication               | 🔶 | 40%  |
+| Account creation and login page   | 🔶 | 80%  |
+| User Authentication               | 🔶 | 70%  |
 | Status Dashboard Homepage         | ⛔️ | 0%   |
 | Resume Parsing                    | ⛔️ | 0%   |
 | Company Management System         | ⛔️ | 0%   |
 | Contact Management System         | ⛔️ | 0%   |
 | Reminder System                   | ⛔️ | 0%   |
-| Filtering Options                 | 🔶 | 25%  |
+| Filtering Options                 | 🔶 | 100%  |
 | Website Navigation                | 🔶 | 60%  |
 | Analytics Dashboard               | ⛔️ | 0%   |
-| Job Tracking Page (Main app)      | 🔶 | 90%  |
+| Job Tracking Page (Main app)      | 🔶 | 60%  |
 
 ## Current Project Status Summary: ✅
 
