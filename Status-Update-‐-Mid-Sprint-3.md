@@ -35,9 +35,10 @@ With the mid of Sprint 3, the project has shifted focus on getting the job track
 The team is currently focused to complete the Job Tracking Page's full functionality. 
 
 ## Team Goals for the upcoming week: 
-- Complete all remaining unctionality for job tracking page
+- Complete all remaining CRUD functionality for job tracking page
 - Complete tables for database
-- Complete login page.
+- Complete Google Authentication Token Exchange with the backend.
+- Frontend hosting on AWS S3, with that we should have all our systems deployed on cloud.
 
 ## Individual Team Member Status:
 
