@@ -37,7 +37,9 @@ The team is currently focused to complete the remaining functionality for the Jo
 ## Team Goals for the upcoming week: 
 - Complete all remaining CRUD functionality for job tracking page.
 - Homepage Dashboard
-- Complete Authentication
+- Complete Authentication and Authorization.
+- Resume Parser.
+- Automated Testing for both(angular and Django) repositories.
 
 ## Individual Team Member Status:
 
@@ -49,9 +51,9 @@ The team is currently focused to complete the remaining functionality for the Jo
 
 * **Next week:** Complete all remaining functionality for job application page and get begin other feature development.
 
-* **Dev:** 
+* **Dev:** Working on job application and crud function
 
-  **Next week:** 
+  **Next week:** Keyword extraction from job description and resume.
 
 * **Arjun:** Resolving errors for the frontend hosting.
 
