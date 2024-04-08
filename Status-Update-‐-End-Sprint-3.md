@@ -21,10 +21,10 @@
 | Company Management System         | ⛔️ | 0%   |
 | Contact Management System         | ⛔️ | 0%   |
 | Reminder System                   | ⛔️ | 0%   |
-| Filtering Options                 | 🔶 | 25%  |
+| Filtering Options                 | ✅ | 100%  |
 | Website Navigation                | 🔶 | 60%  |
 | Analytics Dashboard               | ⛔️ | 0%   |
-| Job Tracking Page (Main app)      | 🔶 | 95%  |
+| Job Tracking Page (Main app)      | 🔶 | 50%  |
 
 ## Current Project Status Summary: ✅
 
@@ -35,15 +35,15 @@ With the end of Sprint 3, the project has nearly completed full functionality. H
 The team is currently focused to complete the remaining functionality for the Job Tracking Page feature. 
 
 ## Team Goals for the upcoming week: 
-- Complete all remaining functionality for job tracking page.
-- Complete tables for database.
-- Complete login page.
+- Complete all remaining CRUD functionality for job tracking page.
+- Homepage Dashboard
+- Complete Authentication
 
 ## Individual Team Member Status:
 
-* **Raj:** 
+* **Raj:** Worked on deleting applications from the grid, filtering pipeline is completely finished, ag-grid has been updated to enterprise version and added features like row grouping and column selections
 
-  **Next week:** 
+  **Next week:** send user job with POST api, receive GET api of job applications, make a DELETE request to delete the application and create a Dashboard for our homepage.
 
 * **Omar:** Worked on database connections for main job application page functionality on the backend.
 
@@ -64,7 +64,7 @@ The team is currently focused to complete the remaining functionality for the Jo
 ## Past week team activities:
 
 * Status meeting (ALL) 04/02/2024
-* Development meeting (ALL) 04/07/2024
+* Development meeting (Raj, Dev, Arjun) 04/07/2024
 * Backend discussion (Omar and Dev) 04/04/2024
 
 ## Team Project Decisions:
