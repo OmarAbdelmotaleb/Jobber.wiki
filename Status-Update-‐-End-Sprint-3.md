@@ -1,0 +1,76 @@
+# Project Jobber Status Update
+## END of Sprint 3
+## Date:  2024-04-01 - 2024-04-08
+## Major Project Feature Summary:
+
+| Status | Symbol | 
+|:--|:--|
+| Completed | ✅ |
+| In Progress | 🔶 |
+| Pending | ⛔️ |
+
+
+**Major Project Feature % completed to date**
+
+| Feature | Status | Completion Percentage |
+|:--|:--|:-- |
+| Account creation and login page   | 🔶 | 75%  |
+| User Authentication               | 🔶 | 40%  |
+| Status Dashboard Homepage         | ⛔️ | 0%   |
+| Resume Parsing                    | ⛔️ | 0%   |
+| Company Management System         | ⛔️ | 0%   |
+| Contact Management System         | ⛔️ | 0%   |
+| Reminder System                   | ⛔️ | 0%   |
+| Filtering Options                 | 🔶 | 25%  |
+| Website Navigation                | 🔶 | 60%  |
+| Analytics Dashboard               | ⛔️ | 0%   |
+| Job Tracking Page (Main app)      | 🔶 | 95%  |
+
+## Current Project Status Summary: ✅
+
+With the end of Sprint 3, the project has nearly completed full functionality. However, we encountered some challenges which will end up pushing 100% completion to the mid of Sprint 4. In addition to this, we want to now shift our focus on the remaining features to be completed.
+
+## Team Status Summary:
+
+The team is currently focused to complete the remaining functionality for the Job Tracking Page feature. 
+
+## Team Goals for the upcoming week: 
+- Complete all remaining functionality for job tracking page.
+- Complete tables for database.
+- Complete login page.
+
+## Individual Team Member Status:
+
+* **Raj:** 
+
+  **Next week:** 
+
+* **Omar:** Worked on database connections for main job application page functionality on the backend.
+
+* **Next week:** Complete all remaining functionality for job application page and get begin other feature development.
+
+* **Dev:** 
+
+  **Next week:** 
+
+* **Arjun:** Resolving errors for the frontend hosting.
+
+  **Next week:** Creating CI/CD pipeline for the front end.
+
+* **Amith:** Collaborated with backend to migrate database table.
+
+  **Next week:** Working on company and job tables.
+
+## Past week team activities:
+
+* Status meeting (ALL) 04/02/2024
+* Development meeting (ALL) 04/07/2024
+* Backend discussion (Omar and Dev) 04/04/2024
+
+## Team Project Decisions:
+
+* No major decisions of last week.
+
+## Other Comments:
+
+* Slow development pace on the backend.
